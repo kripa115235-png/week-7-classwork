@@ -1,0 +1,11 @@
+/* Remove default browser spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Set default page font */
+body {
+  font-family: Arial, sans-serif;
+}
